@@ -1,0 +1,36 @@
+{
+  "primary": {
+    "label": "primary (Q4_K_M)",
+    "model_path": "/mnt/d/Vin/Lab/Day20/Day20-Track2-ModelServing-Lab/models/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "n_threads": 6,
+    "n_ctx": 2048,
+    "n_batch": 512,
+    "n_gpu_layers": 99,
+    "load_ms": 37560.0,
+    "ttft_ms_p50": 154.6,
+    "ttft_ms_p95": 391.7,
+    "tpot_ms_p50": 26.75,
+    "tpot_ms_p95": 29.61,
+    "e2e_ms_p50": 1821.6,
+    "e2e_ms_p95": 2056.0,
+    "e2e_ms_p99": 2124.4,
+    "decode_rate_tok_s": 37.4
+  },
+  "compare": {
+    "label": "compare (Q2_K)",
+    "model_path": "/mnt/d/Vin/Lab/Day20/Day20-Track2-ModelServing-Lab/models/tinyllama-1.1b-chat-v1.0.Q2_K.gguf",
+    "n_threads": 6,
+    "n_ctx": 2048,
+    "n_batch": 512,
+    "n_gpu_layers": 99,
+    "load_ms": 23454.4,
+    "ttft_ms_p50": 174.6,
+    "ttft_ms_p95": 243.9,
+    "tpot_ms_p50": 23.36,
+    "tpot_ms_p95": 24.46,
+    "e2e_ms_p50": 1621.4,
+    "e2e_ms_p95": 1718.5,
+    "e2e_ms_p99": 1734.8,
+    "decode_rate_tok_s": 42.8
+  }
+}
